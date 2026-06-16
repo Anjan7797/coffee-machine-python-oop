@@ -1,0 +1,38 @@
+{
+    "resources": {
+        "water": 300,
+        "milk": 150,
+        "coffee": 250
+    },
+    "money": 15.0,
+    "history": [
+        {
+            "drink": "cappuccino",
+            "cost": 3.0
+        },
+        {
+            "drink": "espresso",
+            "cost": 1.5
+        },
+        {
+            "drink": "latte",
+            "cost": 2.5
+        },
+        {
+            "drink": "espresso",
+            "cost": 1.5
+        },
+        {
+            "drink": "latte",
+            "cost": 2.5
+        },
+        {
+            "drink": "espresso",
+            "cost": 1.5
+        },
+        {
+            "drink": "latte",
+            "cost": 2.5
+        }
+    ]
+}
