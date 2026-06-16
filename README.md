@@ -1,3 +1,5 @@
+![Python](https://img.shields.io/badge/python-3.13-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 # ☕ Coffee Machine (OOP Version)
 
 This is a Python coffee machine project where I rebuilt my earlier functional version using Object-Oriented Programming.
